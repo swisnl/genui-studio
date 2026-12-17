@@ -2,7 +2,6 @@
 
 [![npm](https://img.shields.io/npm/v/@swis/genui-studio.svg)](https://www.npmjs.com/package/@swis/genui-studio)
 [![Software License](https://img.shields.io/github/license/swisnl/genui-studio.svg)](LICENSE)
-[![Buy us a tree](https://img.shields.io/badge/Treeware-%F0%9F%8C%B3-lightgreen.svg)](https://plant.treeware.earth/swisnl/genui-studio)
 [![Made by SWIS](https://img.shields.io/badge/%F0%9F%9A%80-made%20by%20SWIS-%230737A9.svg)](https://www.swis.nl)
 
 An AI-powered visual UI widget builder and design studio. Create, edit, and manage reusable widget templates with the help of Claude or ChatGPT.
@@ -117,8 +116,6 @@ Please review [our security policy](../../security/policy) on how to report secu
 ## License
 
 This package is open-sourced software licensed under the [GPL License](LICENSE).
-
-This package is [Treeware](https://treeware.earth). If you use it in production, then we ask that you [**buy the world a tree**](https://plant.treeware.earth/swisnl/genui-studio) to thank us for our work. By contributing to the Treeware forest you'll be creating employment for local families and restoring wildlife habitats.
 
 ## SWIS :heart: Open Source
 
