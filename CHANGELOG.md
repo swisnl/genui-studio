@@ -12,6 +12,13 @@ All notable changes to `genui-studio` will be documented in this file.
 - An agent run stops after 8 tool rounds
 - Agent edits to a widget are now part of the undo history
 
+### Security
+- Update `@swis/genui-widgets` to 1.2.2 (security release)
+- Update transitive dependencies with known vulnerabilities (`@vue/server-renderer`, `form-data`, `nanoid`, `postcss`, `source-map-js`)
+
+### Fixed
+- Release workflow: commit `package-lock.json` and install with `npm ci`, so CI builds the same dependency versions as local builds
+
 ## 1.4.0
 
 ### Added

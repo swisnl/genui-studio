@@ -20,14 +20,14 @@ jobs:
           node-version: '24'
           registry-url: 'https://registry.npmjs.org'
       - name: Install npm modules
-        run: npm install
+        run: npm ci
       - name: Create tarball
         run: npm pack
 
       - name: Release (GitHub)
-        uses: softprops/action-gh-release@v1
+        uses: softprops/action-gh-release@v2
         with:
-          draft: true
+          generate_release_notes: true
           fail_on_unmatched_files: true
           files: '*.tgz'
 
